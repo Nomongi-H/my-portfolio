@@ -1,0 +1,175 @@
+:root{
+  --max-width:1100px;
+  --gap:1.25rem;
+  --bg:#ffffff;
+  --fg:#0b1220;
+  --muted:#6b7280;
+  --accent:#2563eb;
+  --card:#f8fafc;
+  --radius:10px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:var(--fg);
+  line-height:1.5;
+}
+
+/* container */
+.container{
+  width:90%;
+  max-width:var(--max-width);
+  margin:0 auto;
+  padding:2rem 0;
+}
+
+
+/* Header */
+.site-header{
+  border-bottom:1px solid #e6e9ef;
+  background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.6));
+  position:sticky;
+  top:0;
+  z-index:30;
+}
+.header-inner{
+  display:flex;
+  gap:var(--gap);
+  align-items:center;
+  justify-content:space-between;
+  padding:0.75rem 0;
+}
+.brand{font-weight:700; text-decoration:none; color:var(--fg)}
+.main-nav{display:flex; align-items:center}
+#nav-toggle{display:none}
+.nav-list{list-style:none; display:flex; gap:1rem; margin:0; padding:0}
+.nav-list a{text-decoration:none; color:var(--fg); padding:0.4rem 0.6rem; border-radius:6px}
+.nav-list a:hover, .nav-list a:focus{background:#f1f5f9}
+
+/* Hero */
+.hero{padding:4rem 0; background:linear-gradient(180deg,#f8fafc,#fff)}
+.hero h1{margin:0 0 0.5rem 0; font-size:2rem; color: #111111 }
+.lead{color:var(--muted)}
+
+/* About */
+.about-grid{display:grid; grid-template-columns:1fr 280px; gap:var(--gap); align-items:center}
+.about-image img{width:100%; border-radius:12px; object-fit:cover}
+
+/* Projects */
+.project-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem}
+.project-card{background:var(--card); border-radius:var(--radius); overflow:hidden; box-shadow:0 6px 18px rgba(10,10,20,0.04)}
+.project-card img{width:100%; height:160px; object-fit:cover}
+.project-body{padding:1rem}
+.project-desc{color:var(--muted); margin:0.25rem 0}
+.tech{font-size:0.85rem; color:var(--muted)}
+
+
+
+
+/* Buttons */
+.btn{background:var(--accent); color:#fff; padding:0.6rem 1rem; text-decoration:none; border-radius:8px; border:none; cursor:pointer}
+.btn.ghost, .btn.ghost:hover{background:transparent; color:var(--accent); border:1px solid #e6e9ef}
+.btn.small{padding:0.4rem 0.6rem; font-size:0.9rem}
+
+/* Contact form */
+.contact-form label{display:block; margin-bottom:0.75rem}
+.contact-form input, .contact-form textarea{width:100%; padding:0.6rem; border:1px solid #e6e9ef; border-radius:8px}
+.form-actions{display:flex; gap:1rem; align-items:center}
+
+/* Footer */
+.site-footer{border-top:1px solid #e6e9ef; padding:1rem 0; text-align:center; font-size:0.9rem; color:var(--muted)}
+
+/* Responsive */
+@media (max-width:900px){
+  .project-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  #nav-toggle{display:inline-block}
+  .nav-list{display:none; position:absolute; right:1rem; top:64px; background:var(--bg); padding:0.5rem; box-shadow:0 8px 30px rgba(0,0,0,0.08); border-radius:8px}
+  .nav-list.open{display:flex; flex-direction:column; gap:0.25rem}
+  .project-grid{grid-template-columns:1fr}
+}
+
+
+/* ================================
+   PROJECT SECTION — MODERN DESIGN
+=================================== */
+
+.project-section {
+  /* padding: 0rem 1.5rem 4rem; */
+  display: flex;
+  justify-content: center;
+}
+
+.project-section h2 {
+ text-align: center;
+    /* margin-top: 0rem; */
+    font-size: 2rem;
+    font-weight: 500;
+    color: #f1e8e8;
+    /* padding: 2rem; */
+    /* margin: 0; */
+    /* position: relative; */
+
+}
+/* Main container */
+.project-container {
+  width: 100%;
+    max-width: 950px;
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 2rem;
+    box-shadow:
+        0 1px 4px rgba(0,0,0,0.06),
+        0 8px 24px rgba(0,0,0,0.08);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    margin-top: 6rem !important;
+}
+
+/* Hover animation */
+.project-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 
+    0 4px 12px rgba(0,0,0,0.08),
+    0 12px 32px rgba(0,0,0,0.12);
+}
+
+/* Project Title & Info */
+.project-info h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  color: #0f172a; /* Deep slate for modern feel */
+}
+
+.project-info p {
+  font-size: 1.0rem;
+  line-height: 1.6;
+  color: #475569; /* Modern grey text */
+}
+
+/* Video styling */
+.project-video video,
+.project-video iframe {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 
+    0 4px 18px rgba(0,0,0,0.10);
+}
+
+/* Responsive Fix */
+@media (max-width: 750px) {
+  .project-container {
+    grid-template-columns: 1fr;
+    padding: 2rem;
+  }
+
+}

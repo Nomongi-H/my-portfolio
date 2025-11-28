@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nomongi-Hlatshwayo — Portfolio</title>
+  <meta name="description" content="Portfolio of Nomongi Hlatshwayo — web developer (HTML, CSS, JavaScript)." />
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Nomongi Hlatshwayo</a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <button id="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" aria-pressed="false" title="Toggle light/dark">🌙</button>
+        <a id="resume-link" class="btn" href="more/Certificate AI.pdf" download="Nomongi_Resume.pdf">Download Résumé</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Hi — I'm Nomongi Hlatshwayo</h1>
+        <p class="lead">A results-driven IT professional learning full-stack development. I build responsive web apps using HTML, CSS & JavaScript.</p>
+        <p>
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn ghost" href="#contact">Contact Me</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="container about">
+      <h2>About</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Software Developer with hands-on experience in building web applications using HTML, CSS, JavaScript, C#, and ASP.NET. Strong understanding of software engineering principles, databases (SQL/NoSQL), and Agile development. Passionate about writing clean, maintainable code and continuously improving my skills. Experienced in delivering technical solutions and collaborating with teams to develop user-focused software.</p>
+          <ul>
+            <li>Skills: HTML, CSS, JavaScript, Azure, SQL</li>
+            <li>Interested in: building maintainable web apps, learning cloud-native patterns</li>
+          </ul>
+        </div>
+        <div class="about-image">
+          <img src="more\female-developer-background_665280-9660.jpg" alt=" illustrative image" />
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT -->
+    <!-- Idea is to add a vid demonstration of this current project -->
+    <section id="projects" class="project-section">
+    <h2>Project</h2>
+    <div class="project-container">
+      <div class="project-info">
+        <h3>Web Application Demo</h3>
+        <p>
+          This project showcases a fully responsive web application built with 
+          <strong>HTML, CSS, and JavaScript</strong>. It demonstrates interactive UI 
+          elements, dynamic content rendering, and modern layout practices.
+        </p>
+      </div>
+
+      <div class="project-video">
+        <!-- Replace with your real video URL -->
+        <video controls>
+          <source src="more\webdev.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+</section>
+
+<!-- Idea is to incorporate a DB so that the information will be sent to an email -->
+    <!-- CONTACT -->
+    <section id="contact" class="container contact">
+      <h2>Contact</h2>
+      <p>Want to collaborate or see more? Send a message.</p>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="6" required></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="btn">Send message</button>
+          <span id="form-status" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Nomongi — <a href="https://www.linkedin.com/in/nomongi-hlatshwayo/" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
